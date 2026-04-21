@@ -1,0 +1,32 @@
+Binaries/
+DerivedDataCache/
+Intermediate/
+Saved/
+.vscode/
+.vs/
+*.VC.db
+*.opensdf
+*.opendb
+*.sdf
+*.sln
+*.suo
+*.xcodeproj
+*.xcworkspace
+*.ipa
+
+# Mac/Windows metadata
+.DS_Store
+Thumbs.db
+
+# Unreal Engine specific
+Build/
+Plugins/*/Binaries/
+Plugins/*/Intermediate/
+
+# Generated code
+*.generated.h
+*.generated.cpp
+
+# User-specific files
+*.user
+*.swp
